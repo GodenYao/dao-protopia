@@ -1,5 +1,7 @@
 # dao-protopia
 
+**中文** · [English](README.en.md)
+
 **贡献计酬型 DAO —— 组织设计规格(草案 v0.2)**
 A living design spec for a contribution-paid, anti-rent-seeking organisation (in Chinese, draft v0.2).
 
